@@ -1,0 +1,7 @@
+<a href="../../Dead%20Sea%20Scroll%20Collection/05%20-%20681%20experimental%205-piece%20layouts/489-19%20-%20And%20see/C0608.svg"><img src="../../Dead%20Sea%20Scroll%20Collection/05%20-%20681%20experimental%205-piece%20layouts/489-19%20-%20And%20see/C0608.svg" width="640" alt="Experimental layout 08 using 5 photos"></a>
+
+<a href="https://www.deadseascrolls.org.il/explore-the-archive/image/B-492861"><img src="../../Dead%20Sea%20Scroll%20Collection/01%20-%202875%20fragment%20outlines/Plate%200079/0079-014.svg" width="122" alt="Source photograph 79/14"></a>
+<a href="https://www.deadseascrolls.org.il/explore-the-archive/image/B-492973"><img src="../../Dead%20Sea%20Scroll%20Collection/01%20-%202875%20fragment%20outlines/Plate%200079/0079-042.svg" width="122" alt="Source photograph 79/42"></a>
+<a href="https://www.deadseascrolls.org.il/explore-the-archive/image/B-363546"><img src="../../Dead%20Sea%20Scroll%20Collection/01%20-%202875%20fragment%20outlines/Plate%200489/0489-006.svg" width="122" alt="Source photograph 489/6"></a>
+<a href="https://www.deadseascrolls.org.il/explore-the-archive/image/B-502748"><img src="../../Dead%20Sea%20Scroll%20Collection/01%20-%202875%20fragment%20outlines/Plate%200090/0090-001.svg" width="122" alt="Source photograph 90/1"></a>
+<a href="https://www.deadseascrolls.org.il/explore-the-archive/image/B-363570"><img src="../../Dead%20Sea%20Scroll%20Collection/01%20-%202875%20fragment%20outlines/Plate%200489/0489-019.svg" width="122" alt="Source photograph 489/19"></a>
