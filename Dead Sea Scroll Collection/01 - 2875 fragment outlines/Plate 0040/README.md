@@ -1,0 +1,10 @@
+<a href="https://www.deadseascrolls.org.il/explore-the-archive/image/B-358187"><img src="0040-001.svg" width="148" alt=""></a>
+<a href="https://www.deadseascrolls.org.il/explore-the-archive/image/B-358189"><img src="0040-002.svg" width="148" alt=""></a>
+<a href="https://www.deadseascrolls.org.il/explore-the-archive/image/B-358191"><img src="0040-003.svg" width="148" alt=""></a>
+<a href="https://www.deadseascrolls.org.il/explore-the-archive/image/B-358193"><img src="0040-004.svg" width="148" alt=""></a>
+<a href="https://www.deadseascrolls.org.il/explore-the-archive/image/B-358195"><img src="0040-005.svg" width="148" alt=""></a>
+<a href="https://www.deadseascrolls.org.il/explore-the-archive/image/B-358197"><img src="0040-006.svg" width="148" alt=""></a>
+<a href="https://www.deadseascrolls.org.il/explore-the-archive/image/B-358199"><img src="0040-007.svg" width="148" alt=""></a>
+<a href="https://www.deadseascrolls.org.il/explore-the-archive/image/B-358201"><img src="0040-008.svg" width="148" alt=""></a>
+<a href="https://www.deadseascrolls.org.il/explore-the-archive/image/B-358203"><img src="0040-009.svg" width="148" alt=""></a>
+<a href="https://www.deadseascrolls.org.il/explore-the-archive/image/B-358205"><img src="0040-010.svg" width="148" alt=""></a>
